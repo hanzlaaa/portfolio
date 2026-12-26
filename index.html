@@ -78,6 +78,9 @@ nav{top:calc(env(safe-area-inset-top,0px) + 10px);max-width:1040px;width:calc(10
 nav a:not(.logo){border:0;border-radius:99px;padding:7px 13px;font-size:.95rem;transition:background .25s}nav a:not(.logo):hover{background:var(--bg)}
 nav a:not(.logo).on{background:var(--a);color:var(--on)}nav button{padding:7px 14px;margin-left:8px}
 @media(max-width:700px){nav{justify-content:space-between}.logo{width:auto;order:-2;font-size:1rem}nav button{order:-1;margin:0;padding:6px 12px;font-size:.8rem}nav a:not(.logo){padding:6px 9px;font-size:.85rem}}
+</style><style>
+nav{position:static;max-width:none;width:100%;margin:0;border-width:0 0 1px;border-radius:0;box-shadow:none;padding:14px max(20px,calc(50% - 500px))}
+.logo:before{content:none}
 </style></head><body><div id="bar"></div>
 <nav><a class="logo" href="#about">Software Engineer</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#projects">Projects</a><a href="#hobbies">Hobbies</a><button id="theme">Dark mode</button></nav>
 <section class="hero" id="about"><div><h1>Hanzala Hanif</h1><svg class="pen" viewBox="0 0 320 40" aria-hidden="true"><path d="M5 25C60 5 90 40 140 22S230 5 250 24s40 8 65-10"/></svg>
